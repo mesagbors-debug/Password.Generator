@@ -1,0 +1,343 @@
+
+* {
+  /* Include padding and border in width/height calculations */
+  box-sizing: border-box;
+  /* Remove default margin from all elements */
+  margin: 0;
+  /* Remove default padding from all elements */
+  padding: 0;
+  /* Set font family to system fonts for performance */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Body styles for main page container */
+body {
+  /* Ensure body takes at least full viewport height */
+  min-height: 100vh;
+  /* Use flexbox for centering layout */
+  display: flex;
+  /* Center content vertically */
+  align-items: center;
+  /* Center content horizontally */
+  justify-content: center;
+  /* Apply radial gradient background from light top to dark bottom */
+  background: radial-gradient(circle at top, #1f2937, #020617);
+  /* Set default text color to light gray */
+  color: #e5e7eb;
+}
+
+/* Main card container styles */
+.card {
+  /* Set fixed width for card */
+  width: 500px;
+  /* Semi-transparent dark blue background */
+  background: rgba(15, 23, 42, 0.95);
+  /* Round corners with large radius */
+  border-radius: 18px;
+  /* Add padding to all sides */
+  padding: 25px 25px 25px;
+  /* Add shadow effect for depth */
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+  /* Add subtle border */
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+/* Card header section styles */
+.card-header {
+  /* Add spacing below header */
+  margin-bottom: 16px;
+}
+
+/* Main title text styles */
+.title {
+  /* Set larger font size */
+  font-size: 1.2rem;
+  /* Make text semi-bold */
+  font-weight: 600;
+}
+
+/* Subtitle text styles */
+.subtitle {
+  /* Set smaller font size */
+  font-size: 0.8rem;
+  /* Set text color to gray */
+  color: #9ca3af;
+  /* Add small top margin */
+  margin-top: 4px;
+}
+
+/* Password display row container styles */
+.password-row {
+  /* Use flexbox layout */
+  display: flex;
+  /* Vertically center items */
+  align-items: center;
+  /* Add space between items */
+  gap: 8px;
+  /* Add spacing below row */
+  margin-bottom: 16px;
+}
+
+/* Password display area styles */
+.password-display {
+  /* Take up remaining space in flex container */
+  flex: 1;
+  /* Dark background color */
+  background: #020617;
+  /* Round corners */
+  border-radius: 10px;
+  /* Add internal padding */
+  padding: 10px 12px;
+  /* Add border */
+  border: 1px solid #334155;
+  /* Use monospace font for better password visibility */
+  font-family: "JetBrains Mono", monospace;
+  /* Set font size */
+  font-size: 0.9rem;
+  /* Set text color to light gray */
+  color: #e5e7eb;
+  /* Prevent text wrapping */
+  white-space: nowrap;
+  /* Hide overflowing text */
+  overflow: hidden;
+  /* Show ellipsis for overflowed text */
+  text-overflow: ellipsis;
+}
+
+/* Copy button styles */
+.copy-btn {
+  /* Set button width */
+  width: 36px;
+  /* Set button height */
+  height: 36px;
+  /* Round corners */
+  border-radius: 10px;
+  /* Add border */
+  border: 1px solid #334155;
+  /* Dark blue background */
+  background: #0f172a;
+  /* Light text color */
+  color: #e5e7eb;
+  /* Show pointer cursor */
+  cursor: pointer;
+  /* Smooth transition for hover effects */
+  transition: background 0.15s, transform 0.1s;
+}
+
+/* Copy button hover state */
+.copy-btn:hover {
+  /* Darken background on hover */
+  background: #020617;
+  /* Move button up slightly for lift effect */
+  transform: translateY(-1px);
+}
+
+/* Generic section container styles */
+.section {
+  /* Add spacing between sections */
+  margin-bottom: 14px;
+}
+
+/* Section label styles */
+.section-label {
+  /* Set small font size */
+  font-size: 0.8rem;
+  /* Set text color to gray */
+  color: #9ca3af;
+  /* Add spacing below label */
+  margin-bottom: 6px;
+  /* Use flexbox layout */
+  display: flex;
+  /* Spread content to both ends */
+  justify-content: space-between;
+}
+
+/* Length value display styles */
+.length-value {
+  /* Make value bold */
+  font-weight: 600;
+}
+
+/* Range slider input styles */
+input[type="range"] {
+  /* Make slider full width */
+  width: 100%;
+  /* Set track height */
+  height: 6px;
+  /* Round track ends */
+  border-radius: 999px;
+  /* Dark background for track */
+  background: #020617;
+  /* Add subtle border */
+  border: 1px solid #1f2937;
+}
+
+/* Range slider thumb (handle) styles for webkit browsers */
+input[type="range"]::-webkit-slider-thumb {
+  /* Set thumb width */
+  width: 16px;
+  /* Set thumb height */
+  height: 16px;
+  /* Make thumb circular */
+  border-radius: 50%;
+  /* Apply gradient from green to blue */
+  background: linear-gradient(135deg, #22c55e, #3b82f6);
+  /* Add border around thumb */
+  border: 2px solid #020617;
+  /* Add glow effect around thumb */
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+}
+
+/* Options container styles */
+.options {
+  /* Use grid layout */
+  display: grid;
+  /* Create two columns of equal width */
+  grid-template-columns: 1fr 1fr;
+  /* Add spacing between items */
+  gap: 6px 10px;
+  /* Set small font size */
+  font-size: 0.8rem;
+}
+
+/* Individual option label styles */
+.option {
+  /* Use flexbox layout */
+  display: flex;
+  /* Vertically center items */
+  align-items: center;
+  /* Add space between checkbox and text */
+  gap: 6px;
+}
+
+/* Checkbox input styles */
+.option input {
+  /* Set checkbox color to green */
+  accent-color: #22c55e;
+}
+
+/* Generate button styles */
+.generate-btn {
+  /* Make button full width */
+  width: 100%;
+  /* Set vertical padding */
+  padding: 10px 0;
+  /* Round button edges */
+  border-radius: 999px;
+  /* Remove default border */
+  border: none;
+  /* Show pointer cursor */
+  cursor: pointer;
+  /* Apply gradient from green to blue */
+  background: linear-gradient(135deg, #22c55e, #3b82f6);
+  /* Set text color to white */
+  color: white;
+  /* Make text bold */
+  font-weight: 600;
+  /* Set font size */
+  font-size: 0.9rem;
+  /* Add top margin */
+  margin-top: 10px;
+}
+
+/* Strength indicator row styles */
+.strength-row {
+  /* Add top margin for spacing */
+  margin-top: 14px;
+}
+
+/* Strength label row styles */
+.strength-label-row {
+  /* Use flexbox layout */
+  display: flex;
+  /* Spread label and value to ends */
+  justify-content: space-between;
+  /* Set small font size */
+  font-size: 0.75rem;
+  /* Set text color to gray */
+  color: #9ca3af;
+}
+
+/* Strength value display styles */
+.strength-value {
+  /* Make value bold */
+  font-weight: 600;
+}
+
+/* Strength indicator bar background styles */
+.strength-bar {
+  /* Make bar full width */
+  width: 100%;
+  /* Set bar height */
+  height: 7px;
+  /* Round bar ends */
+  border-radius: 999px;
+  /* Dark background color */
+  background: #020617;
+  /* Add subtle border */
+  border: 1px solid #1f2937;
+  /* Hide overflowing fill */
+  overflow: hidden;
+}
+
+/* Strength indicator fill bar styles */
+.strength-fill {
+  /* Fill entire height of container */
+  height: 100%;
+  /* Start with 0% width */
+  width: 0%;
+  /* Smooth animation when width changes */
+  transition: width 0.2s ease;
+}
+
+/* Weak strength color styling */
+.strength-weak {
+  /* Set fill color to red */
+  background: #ef4444;
+}
+
+/* Medium strength color styling */
+.strength-medium {
+  /* Set fill color to yellow */
+  background: #eab308;
+}
+
+/* Strong strength color styling */
+.strength-strong {
+  /* Set fill color to green */
+  background: #22c55e;
+}
+
+/* Toast notification styles */
+.toast {
+  /* Fix position at bottom right */
+  position: fixed;
+  /* Position from bottom */
+  bottom: 18px;
+  /* Position from right */
+  right: 18px;
+  /* Dark blue background */
+  background: #0f172a;
+  /* Light gray text */
+  color: #e5e7eb;
+  /* Add internal padding */
+  padding: 8px 12px;
+  /* Make toast pill-shaped */
+  border-radius: 999px;
+  /* Add green border */
+  border: 1px solid #22c55e;
+  /* Start hidden */
+  opacity: 0;
+  /* Start slightly below final position */
+  transform: translateY(8px);
+  /* Smooth transition for show/hide animation */
+  transition: opacity 0.15s, transform 0.15s;
+}
+
+/* Toast notification visible state */
+.toast.show {
+  /* Make toast fully visible */
+  opacity: 1;
+  /* Move toast to final position */
+  transform: translateY(0);
+}

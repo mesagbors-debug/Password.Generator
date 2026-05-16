@@ -1,0 +1,107 @@
+<!-- specifying this is an HTML document -->
+<!DOCTYPE html>
+<!--  English language specification -->
+<html lang="en">
+<!-- Head section containing metadata and document configuration -->
+<head>
+    <!-- Character encoding set to UTF-8 for international character support -->
+    <meta charset="UTF-8">
+    <!-- Viewport settings for responsive design and initial zoom level -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Page title  -->
+    <title>Password Generator</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<!-- Body section containing all visible page content -->
+<body>
+    <!-- Main container card div with class for styling -->
+    <div class="card">
+        <!-- Header section containing title and subtitle -->
+        <div class="card-header">
+            <!-- Title text for the application -->
+            <div class="title">Password Generator</div>
+            <!-- Subtitle with brief description -->
+            <div class="subtitle">Create strong, unique passwords in one click.</div>
+        </div>
+
+        <!-- Row containing password display and copy button -->
+        <div class="password-row">
+            <!-- Display area for the generated password -->
+            <div id="passwordDisplay" class="password-display">
+                <!-- Default placeholder text -->
+                Click "Generate" to create a password
+            </div>
+            <!-- Button for copying password to clipboard -->
+            <button id="copyBtn" class="copy-btn" title="Copy password">📋</button>
+        </div>
+
+        <!-- Section for password length control -->
+        <div class="section">
+            <!-- Label row showing password length text and current value -->
+            <div class="section-label">
+                <!-- Password length label text -->
+                <span>Password Length</span>
+                <!-- Dynamic element showing current length value -->
+                <span class="length-value" id="lengthValue">17</span>
+            </div>
+            <!-- Slider input for adjusting password length (4-32 characters) -->
+            <input type="range" id="lengthSlider" min="4" max="32" value="17" title="Adjust password length" />
+        </div>
+
+        <!-- Section for character type options -->
+        <div class="section">
+            <!-- Label for options section -->
+            <div class="section-label"><span>Options</span></div>
+            <!-- Container for checkbox options -->
+            <div class="options">
+                <!-- Checkbox option for uppercase letters (checked by default) -->
+                <label class="option">
+                    <input type="checkbox" id="uppercase" checked />
+                    <span>Include Uppercase</span>
+                </label>
+                <!-- Checkbox option for lowercase letters (checked by default) -->
+                <label class="option">
+                    <input type="checkbox" id="lowercase" checked />
+                    <span>Include Lowercase</span>
+                </label>
+                <!-- Checkbox option for numeric digits (checked by default) -->
+                <label class="option">
+                    <input type="checkbox" id="numbers" checked />
+                    <span>Include Numbers</span>
+                </label>
+                <!-- Checkbox option for special symbols (checked by default) -->
+                <label class="option">
+                    <input type="checkbox" id="symbols" checked />
+                    <span>Include Symbols</span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Main button to trigger password generation -->
+        <button id="generateBtn" class="generate-btn">Generate Password</button>
+
+        <!-- Section for password strength indicator -->
+        <div class="strength-row">
+            <!-- Label row with strength text and dynamic strength value -->
+            <div class="strength-label-row">
+                <!-- Strength label text -->
+                <span>Password Strength</span>
+                <!-- Dynamic element showing strength level (weak/medium/strong) -->
+                <span id="strengthText" class="strength-value">-</span>
+            </div>
+            <!-- Visual strength indicator bar -->
+            <div class="strength-bar">
+                <!-- Filled portion of strength bar that expands based on strength -->
+                <div id="strengthFill" class="strength-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast notification element for copy feedback -->
+    <div id="toast" class="toast">Password copied!</div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
